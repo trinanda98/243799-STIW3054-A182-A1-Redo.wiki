@@ -1,1 +1,2 @@
-Welcome to the 243799-STIW3054-A182-A1-Redo wiki!
+Click here to watch the video:
+https://youtu.be/h9LhjX6Qn_U
